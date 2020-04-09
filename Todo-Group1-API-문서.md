@@ -16,84 +16,76 @@ Request (Body. JSON)
 }
 ```
 
-Response
-
+## 초기화면
+Post http://15.165.109.128/api/columns
 ### 카드 데이터가 없을 때 
 ```
-{
-    "columns": [
-    {
-        "section": "todo",
-        "id": 1,
-        "se" : 0,
-        "cards": [
-        ]
-    },
-    {
-        "columnName": "in progress",
-        "id": 2,
-        "index" : 1,
-        "cards": [
-        ]
-    }
-  ]
-}
+[
+  {
+    "id": 1,
+    "columnName": "Todo",
+    "section": 0,
+    "cards": [
+      
+    ]
+  },
+  {
+    "id": 2,
+    "columnName": "In Progress",
+    "section": 1,
+    "cards": [
+      
+    ]
+  },
+  {
+    "id": 3,
+    "columnName": "Done",
+    "section": 2,
+    "cards": [
+      
+    ]
+  }
+]
 ```
 
 
 ### 카드 데이터가 있을 때 
 ```
-{
-    "columns": [
-    {
-        "columnName": "todo",
+[
+  {
+    "id": 1,
+    "columnName": "Todo",
+    "section": 0,
+    "cards": [
+      {
         "id": 1,
-        "section" : 0,
-        "cards": [
-            {
-                "id": "1",
-                "title": "hi",
-                "contents": "hey you",
-                "userid": "sunny",
-                "device": "web",
-                "row": 1
-            },
-            {
-                "id": "2",
-                "title": "no",
-                "contents": "hate you",
-                "userid": "honux",
-                "device": "web",
-                "row": 2
-            }
-        ]
-    },
-    {
-        "columnName": "in progress",
-        "id": 2,
-        "section" : 1,
-        "cards": [
-            {
-                "id": "1",
-                "title": "hi",
-                "contents": "hey you",
-                "userid": "sunny",
-                "device": "web",
-                "row": 1
-            },
-            {
-                "id": "2",
-                "title": "no",
-                "contents": "hate you",
-                "userid": "honux",
-                "device": "web",
-                "row": 2
-            }
-        ]
-    }
-  ]
-}
+        "userId": "1",
+        "title": "아니",
+        "contents": "배고프다",
+        "device": "web",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "columnName": "In Progress",
+    "section": 1,
+    "cards": [
+      
+    ]
+  },
+  {
+    "id": 3,
+    "columnName": "Done",
+    "section": 2,
+    "cards": [
+      
+    ]
+  }
+]
 ```
+cards의 user_id는 user의 id값 (int)
 
 > - server -> client JWT 전달 방식 추후 추가 예정
 
@@ -198,11 +190,12 @@ request (Body. JSON)
 |속성|내용|
 |------|---|
 |id|Card의 고유한 키|
-|column|Card의 상태 ex) "todo", "InProgress"|
+|columnName|Card의 상태 ex) "todo", "InProgress"|
+|section|column의 순서|
 |title|Card의 제목 및 내용, (FE에서 요청시 contents 역할)|
 |contents|Card의 내용|
 |device|사용자가 Card 작성할 때 사용한 장치|
-|index|Column 내 Card의 순서|
+|row|Column 내 Card의 순서|
 |fromColumn|Card가 이동할 때 기존 컬럼|
 |toColumn|Card가 이동되는 컬럼|
 |toIndex|Card가 이동될 때 변경되는 컬럼 내 순서|
