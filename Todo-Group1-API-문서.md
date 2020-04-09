@@ -17,7 +17,7 @@ Request (Body. JSON)
 ```
 
 ## 초기화면
-Post http://15.165.109.128/api/columns
+GET http://15.165.109.128/api/columns
 ### 카드 데이터가 없을 때 
 ```
 [
