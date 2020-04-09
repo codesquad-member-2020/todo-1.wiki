@@ -93,7 +93,7 @@ cards의 user_id는 user의 id값 (int)
 
 ## 추가 (POST)
 
-Post http://15.165.109.128/api/card/1
+Post http://15.165.109.128/api/columns/1/cards
 - FE 개발자도 title에 정보 입력해서 전달하는 걸로
 
 request (Body. JSON)
@@ -105,7 +105,7 @@ request (Body. JSON)
   "title": "회고",
   "contents": "행아웃 17:00"
   "device": "iOS",
-  "index": 1
+  "row": 1
 }
 ```
 
@@ -119,7 +119,7 @@ HTTP/1.1 200 OK
 
 ## 변경 (PUT)
 
-Put http://15.165.109.128/api/card/1
+Put http://15.165.109.128/api/columns/1/cards/1
 
 request (Body. JSON)
 
@@ -130,7 +130,7 @@ request (Body. JSON)
   "title": "회고",
   "contents": "행아웃 17:00"
   "device": "iOS",
-  "index": 1
+  "row": 1
 }
 ```
 
@@ -144,7 +144,7 @@ HTTP/1.1 200 OK
 
 ## 삭제 (DELETE)
 
-Delete http://15.165.109.128/api/card/1
+Delete http://15.165.109.128/api/columns/1/cards/1
 
 reqeust 
 
@@ -168,7 +168,7 @@ HTTP/1.1 200 OK
 
 ## 이동 (Drag n Drop)
 
-Put http://15.165.109.128/api/card/move/1
+Put http://15.165.109.128/api/columns/2/cards/1
 
 request (Body. JSON)
 
@@ -177,7 +177,7 @@ request (Body. JSON)
   "id": 1
   "fromColumn": "toDo"
   "toColumn": "done"
-  "toIndex": 3
+  "toRow": 3
 }
 ```
 > - index 시작 1부터.
@@ -198,4 +198,4 @@ request (Body. JSON)
 |row|Column 내 Card의 순서|
 |fromColumn|Card가 이동할 때 기존 컬럼|
 |toColumn|Card가 이동되는 컬럼|
-|toIndex|Card가 이동될 때 변경되는 컬럼 내 순서|
+|torow|Card가 이동될 때 변경되는 컬럼 내 순서|
