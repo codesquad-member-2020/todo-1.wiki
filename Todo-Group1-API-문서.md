@@ -23,9 +23,9 @@ Response
 {
     "columns": [
     {
-        "columnName": "todo",
+        "section": "todo",
         "id": 1,
-        "index" : 0,
+        "se" : 0,
         "cards": [
         ]
     },
@@ -48,7 +48,7 @@ Response
     {
         "columnName": "todo",
         "id": 1,
-        "index" : 0,
+        "section" : 0,
         "cards": [
             {
                 "id": "1",
@@ -56,7 +56,7 @@ Response
                 "contents": "hey you",
                 "userid": "sunny",
                 "device": "web",
-                "index": 1
+                "row": 1
             },
             {
                 "id": "2",
@@ -64,14 +64,14 @@ Response
                 "contents": "hate you",
                 "userid": "honux",
                 "device": "web",
-                "index": 2
+                "row": 2
             }
         ]
     },
     {
         "columnName": "in progress",
         "id": 2,
-        "index" : 1,
+        "section" : 1,
         "cards": [
             {
                 "id": "1",
@@ -79,7 +79,7 @@ Response
                 "contents": "hey you",
                 "userid": "sunny",
                 "device": "web",
-                "index": 1
+                "row": 1
             },
             {
                 "id": "2",
@@ -87,7 +87,7 @@ Response
                 "contents": "hate you",
                 "userid": "honux",
                 "device": "web",
-                "index": 2
+                "row": 2
             }
         ]
     }
