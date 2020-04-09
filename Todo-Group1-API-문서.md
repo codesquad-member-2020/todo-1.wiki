@@ -86,6 +86,7 @@ GET http://15.165.109.128/api/columns
 ]
 ```
 cards의 user_id는 user의 id값 (int)
+여러개의 카드를 출력시 위에서 최근에 추가된 카드 순서대로 할 것.
 
 > - server -> client JWT 전달 방식 추후 추가 예정
 
