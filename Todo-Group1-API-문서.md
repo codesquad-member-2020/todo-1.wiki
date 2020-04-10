@@ -170,7 +170,7 @@ HTTP/1.1 200 OK
 
 ## 이동 (Drag n Drop)
 
-Put http://15.165.109.128/api/columns/2/cards/1
+Patch http://15.165.109.128/api/columns/2/cards/1
 
 request (Body. JSON)
 
