@@ -81,7 +81,7 @@ GET http://15.165.109.128/api/columns
     "cards": [
       {
         "id": 1,
-        "userId": "1",
+        "userId": "sunny",
         "title": "아니",
         "contents": "배고프다",
         "device": "web",
@@ -106,7 +106,6 @@ GET http://15.165.109.128/api/columns
 }
 
 ```
-cards의 user_id는 user의 id값 (int)
 <br />
 여러개의 카드를 출력시 위에서 최근에 추가된 카드 순서대로 할 것.
 
@@ -114,17 +113,16 @@ cards의 user_id는 user의 id값 (int)
 
 ## 추가 (POST)
 
-Post http://15.165.109.128/api/card
+Post http://15.165.109.128/api/columns/{id}/cards
 
 request (Body. JSON)
 
 ```
 {
-  "id": "1",
-  "column": 1,
+  "userId": "sunny",
   "title": "회고",
-  "contents": "행아웃 17:00"
-  "device": "iOS",
+  "contents": "행아웃 17:00",
+  "device": "iOS"
 }
 ```
 
@@ -138,17 +136,16 @@ response
 
 ## 변경 (PUT)
 
-Put http://15.165.109.128/api/card/1
+Put http://15.165.109.128/api/columns/{id}/cards/{id}
 
+앞에 id는 column의 id, 뒤에 id는 cards의 id
 request (Body. JSON)
 
 ```
 {
-  "id": 12,
-  "column": 1,
   "title": "회고",
-  "contents": "행아웃 17:00"
-  "device": "iOS",
+  "contents": "행아웃 안함",
+  "device": "iOS"
 }
 ```
 
@@ -162,15 +159,9 @@ response
 
 ## 삭제 (DELETE)
 
-Delete http://15.165.109.128/api/card/1
+Delete http://15.165.109.128/api/columns/{id}/cards/{id}
 
-reqeust 
-
-```
-{
-  "id": 1
-}
-```
+reqeust
 
 resonse 
 
@@ -188,15 +179,14 @@ resonse
 
 ## 이동 (Drag n Drop)
 
-Patch http://15.165.109.128/api/card/1
+Patch http://15.165.109.128/api/columns/{id}/cards/{id}
 
 request (Body. JSON)
 
 ```
 {
-  "id": 1
-  "fromColumn": 1
-  "toColumn": 2
+  "fromColumn": 1,
+  "toColumn": 2,
   "toRow": 3
 }
 ```
@@ -209,16 +199,34 @@ request (Body. JSON)
 
 <br />
 
+## activity (GET)
+
+http://15.165.109.128/api/activity
+
+response
+```
+{
+    "id": 1,
+    "userId": "sunny",
+    "profileURL" : "www.image.com/asdasd"
+    "action" : "add"
+    "title" : "Hey",
+    "fromColumn" : "Todo",
+    "toColumn : "Done",
+    "actionTime" : 2020-04-11 20:48:38
+}
+```
+
 
 ## Data information 
 
 |속성|내용|
 |------|---|
 |id|Card의 고유한 키|
-|columnName|Card의 상태 ex) "todo" = 1, "InProgress" = 2, "Done" = 3|
+|columnName|Card의 상태
 |title|Card의 제목 및 내용, (FE에서 요청시 contents 역할)|
 |contents|Card의 내용|
 |device|사용자가 Card 작성할 때 사용한 장치|
 |fromColumn|Card가 이동할 때 기존 컬럼|
 |toColumn|Card가 이동되는 컬럼|
-|torow|Card가 이동될 때 변경되는 컬럼 내 순서|
+|toRow|Card가 이동될 때 변경되는 컬럼 내 순서|
