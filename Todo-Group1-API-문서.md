@@ -47,7 +47,6 @@ GET http://15.165.109.128/api/columns
       {
          "id":1,
          "columnName":"Todo",
-         "section":0,
          "cards":[
 
          ]
@@ -55,7 +54,6 @@ GET http://15.165.109.128/api/columns
       {
          "id":2,
          "columnName":"In Progress",
-         "section":1,
          "cards":[
 
          ]
@@ -63,7 +61,6 @@ GET http://15.165.109.128/api/columns
       {
          "id":3,
          "columnName":"Done",
-         "section":2,
          "cards":[
 
          ]
@@ -81,7 +78,6 @@ GET http://15.165.109.128/api/columns
   {
     "id": 1,
     "columnName": "Todo",
-    "section": 0,
     "cards": [
       {
         "id": 1,
@@ -89,14 +85,12 @@ GET http://15.165.109.128/api/columns
         "title": "아니",
         "contents": "배고프다",
         "device": "web",
-        "row": 1
       }
       ]
   },
   {
     "id": 2,
     "columnName": "In Progress",
-    "section": 1,
     "cards": [
       
       ]
@@ -104,7 +98,6 @@ GET http://15.165.109.128/api/columns
   {
     "id": 3,
     "columnName": "Done",
-    "section": 2,
     "cards": [
       
       ]
@@ -132,7 +125,6 @@ request (Body. JSON)
   "title": "회고",
   "contents": "행아웃 17:00"
   "device": "iOS",
-  "row": 1
 }
 ```
 
@@ -157,7 +149,6 @@ request (Body. JSON)
   "title": "회고",
   "contents": "행아웃 17:00"
   "device": "iOS",
-  "row": 1
 }
 ```
 
@@ -225,11 +216,9 @@ request (Body. JSON)
 |------|---|
 |id|Card의 고유한 키|
 |columnName|Card의 상태 ex) "todo" = 1, "InProgress" = 2, "Done" = 3|
-|section|column의 순서|
 |title|Card의 제목 및 내용, (FE에서 요청시 contents 역할)|
 |contents|Card의 내용|
 |device|사용자가 Card 작성할 때 사용한 장치|
-|row|Column 내 Card의 순서|
 |fromColumn|Card가 이동할 때 기존 컬럼|
 |toColumn|Card가 이동되는 컬럼|
 |torow|Card가 이동될 때 변경되는 컬럼 내 순서|
