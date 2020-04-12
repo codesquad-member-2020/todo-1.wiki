@@ -5,7 +5,7 @@
 To Do Board에 카드의 추가, 삭제, 이동 시 요청되는 URL과 응답되는 결과를 표현한 API 문서
 
 ## 로그인 (POST)
-Post http://15.165.109.128/api/login
+Post http://13.124.169.123/api/login
 
 Request (Body. JSON)
 
@@ -38,7 +38,7 @@ Cookie: sunny_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ
 ```
 
 ## 초기화면
-GET http://15.165.109.128/api/columns
+GET http://13.124.169.123/api/columns
 ### 카드 데이터가 없을 때 
 ```
 {
@@ -113,7 +113,7 @@ GET http://15.165.109.128/api/columns
 
 ## 추가 (POST)
 
-Post http://15.165.109.128/api/columns/{id}/cards
+Post http://13.124.169.123/api/columns/{id}/cards
 
 request (Body. JSON)
 
@@ -145,7 +145,7 @@ response
 
 ## 변경 (PUT)
 
-Put http://15.165.109.128/api/columns/{id}/cards/{id}
+Put http://13.124.169.123/api/columns/{id}/cards/{id}
 
 앞에 id는 column의 id, 뒤에 id는 cards의 id
 request (Body. JSON)
@@ -177,7 +177,7 @@ response
 
 ## 삭제 (DELETE)
 
-Delete http://15.165.109.128/api/columns/{id}/cards/{id}
+Delete http://13.124.169.123/api/columns/{id}/cards/{id}
 
 reqeust
 
@@ -197,7 +197,7 @@ resonse
 
 ## 이동 (Drag n Drop)
 
-Patch http://15.165.109.128/api/columns/{id}/cards/{id}
+Patch http://13.124.169.123/api/columns/{id}/cards/{id}
 
 request (Body. JSON)
 
@@ -228,7 +228,7 @@ request (Body. JSON)
 
 ## activity (GET)
 
-http://15.165.109.128/api/activity
+http://13.124.169.123/api/activity
 
 response
 ```
