@@ -129,7 +129,16 @@ request (Body. JSON)
 response
 
 ```
-{"status" : 200}
+{
+ "status" : 200,
+ "card": {
+      "id" : 1,
+      "userId": "sunny",
+      "title": "회고",
+      "contents": "행아웃 17:00",
+      "device": "iOS"
+  }
+}
 ```
 
 <br />
@@ -152,7 +161,16 @@ request (Body. JSON)
 response
 
 ```
-{"status" : 200}
+{
+ "status" : 200,
+ "card": {
+      "id" : 1,
+      "userId": "sunny",
+      "title": "회고",
+      "contents": "행아웃 17:00",
+      "device": "iOS"
+  }
+}
 ```
 
 <br />
@@ -193,7 +211,16 @@ request (Body. JSON)
 
 ```
 성공 시 (ok)
-{"status" : 200}
+{
+ "status" : 200,
+ "card": {
+      "id" : 1,
+      "userId": "sunny",
+      "title": "회고",
+      "contents": "행아웃 17:00",
+      "device": "iOS"
+  }
+}
 ```
 > - index 시작 1부터.
 
