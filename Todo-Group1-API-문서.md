@@ -12,7 +12,7 @@ Request (Body. JSON)
 
 ```
 {
-  "id": "sunny",
+  "userId": "sunny",
   "password": "1234"
 }
 ```
