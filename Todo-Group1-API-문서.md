@@ -222,7 +222,7 @@ request (Body. JSON)
   }
 }
 ```
-> - index 시작 1부터.
+> - toRow 시작 0부터.
 
 <br />
 
