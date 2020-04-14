@@ -31,6 +31,15 @@ Response (Body, JSON)
  "jwt" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E"}
 ```
 
+로그인 실패 시 Response(Body, JSON)
+
+```
+{
+    "status": 401,
+    "jwt": null
+}
+```
+
 ### 로그인 이후 리퀘스트 속 쿠키 
 ```
 GET /api/columns HTTP/1.1
