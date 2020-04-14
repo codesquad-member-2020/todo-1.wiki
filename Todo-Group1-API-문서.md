@@ -27,7 +27,8 @@ Set-Cookie: sunny_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5
 Response (Body, JSON) 
 
 ```
-{"status" : 200}
+{"status" : 200
+ "jwt" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E"}
 ```
 
 ### 로그인 이후 리퀘스트 속 쿠키 
@@ -39,7 +40,7 @@ Cookie: sunny_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ
 
 ## 초기화면
 GET http://13.124.169.123/api/columns
-### 카드 데이터가 없을 때 
+### 카드 데이터가 없을 때
 ```
 {
    "status":200,
@@ -68,7 +69,6 @@ GET http://13.124.169.123/api/columns
    ]
 }
 ```
-
 
 ### 카드 데이터가 있을 때 
 ```
@@ -138,6 +138,15 @@ response
       "contents": "행아웃 17:00",
       "device": "iOS"
   }
+}
+```
+
+DB저장 실패 시 response
+
+```
+{
+    "status": 204, 
+    "card": null
 }
 ```
 
@@ -232,6 +241,15 @@ request (Body. JSON)
 }
 ```
 > - toRow 시작 0부터.
+
+DB저장 실패 시 response
+
+```
+{
+    "status": 204, 
+    "card": null
+}
+```
 
 <br />
 
