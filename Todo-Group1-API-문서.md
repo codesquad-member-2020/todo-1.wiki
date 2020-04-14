@@ -230,7 +230,6 @@ request (Body. JSON)
 
 ```
 {
-  "fromColumn": 1,
   "toColumn": 2,
   "toRow": 3
 }
