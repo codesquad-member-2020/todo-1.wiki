@@ -173,6 +173,15 @@ response
 }
 ```
 
+DB저장 실패 시 response
+
+```
+{
+    "status": 204, 
+    "card": null
+}
+```
+
 <br />
 
 ## 삭제 (DELETE)
