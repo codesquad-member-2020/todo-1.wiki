@@ -27,8 +27,11 @@ Set-Cookie: sunny_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5
 Response (Body, JSON) 
 
 ```
-{"status" : 200
- "jwt" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E"}
+{"status" : 200,
+ "jwt" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E",
+"profileURL" : "www.image.com/asdasd",
+"userId" : "sunny"
+}
 ```
 
 로그인 실패 시 Response(Body, JSON)
@@ -170,6 +173,7 @@ request (Body. JSON)
 
 ```
 {
+  "userId": "sunny",
   "title": "회고",
   "contents": "행아웃 안함",
   "device": "iOS"
