@@ -149,7 +149,8 @@ response
       "title": "회고",
       "contents": "행아웃 17:00",
       "device": "iOS"
-  }
+  },
+ "message": "OK"
 }
 ```
 
@@ -191,7 +192,8 @@ response
       "title": "회고",
       "contents": "행아웃 17:00",
       "device": "iOS"
-  }
+  },
+ "message": "OK"
 }
 ```
 
@@ -200,7 +202,8 @@ DB저장 실패 시 response
 ```
 {
     "status": 204, 
-    "card": null
+    "card": null,
+    "message": "No Content"
 }
 ```
 
@@ -249,7 +252,8 @@ request (Body. JSON)
       "title": "회고",
       "contents": "행아웃 17:00",
       "device": "iOS"
-  }
+  },
+ "message": "OK"
 }
 ```
 > - toRow 시작 0부터.
@@ -259,7 +263,8 @@ DB저장 실패 시 response
 ```
 {
     "status": 204, 
-    "card": null
+    "card": null,
+    "message": "Not Json"
 }
 ```
 
