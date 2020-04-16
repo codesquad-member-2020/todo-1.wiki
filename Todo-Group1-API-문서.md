@@ -28,9 +28,7 @@ Response (Body, JSON)
 
 ```
 {"status" : 200,
- "jwt" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E",
-"profileURL" : "www.image.com/asdasd",
-"userId" : "sunny"
+ "jwt" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E"
 }
 ```
 
@@ -48,6 +46,14 @@ Response (Body, JSON)
 GET /api/columns HTTP/1.1
 Host: 15.165.109.128
 Cookie: sunny_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E
+```
+## 유저 정보
+GET http://13.124.169.123/api/userinfo
+```
+{
+  "userId": "sunny",
+  "imageUrl": "https://github.com/corykim0829/todo-1/blob/ios/feature/user-info-view/client-mobile/profileImages/sunny.png?raw=true"
+}
 ```
 
 ## 초기화면
