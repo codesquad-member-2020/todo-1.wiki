@@ -48,7 +48,7 @@ Host: 15.165.109.128
 Cookie: sunny_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdW5ueSJ9.VFqpFXw1hHuQwXcL1FBB7PYYVe488miOCwJxhITbN0E
 ```
 ## 유저 정보
-GET http://13.124.169.123/api/userinfo
+GET http://13.124.169.123/api/userInfo
 ```
 {
   "userId": "sunny",
