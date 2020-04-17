@@ -95,7 +95,8 @@ public class SimpleCorsFilter implements Filter {
 제대로 된걸까라고 생각했으나, 어림도 없지. 또 다시 CORS 에러가 발생했다.
 
 ```javascript
-Access to fetch at '주소' from origin 'http://127.0.0.1:5500' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
+Access to fetch at '주소' from origin 'http://127.0.0.1:5500' has been blocked by CORS policy: 
+Response to preflight request doesn't pass access control check: It does not have HTTP ok status.
 ```
 
 구글링을 해보니 CORS 시 browser에서 API를 받는 서버가 요청을 받을 수 있는지 `OPTIONS` 메소드를 통해 먼저 서버에 호출한다고 한다. 그런데 해당 요청을 보낼 때 request header에 실어보낸 JWT를 받지 못하여 다음과 같은 문제가  발생하였다.
