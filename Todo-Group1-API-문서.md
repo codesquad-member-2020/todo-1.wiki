@@ -264,7 +264,7 @@ resonse
 
 ## 이동 (Drag n Drop)
 
-Patch http://13.124.169.123/api/columns/{id}/cards/{id}
+Post http://13.124.169.123/api/columns/{id}/cards/{id}
 
 > column id는 fromColumn의 id
 
